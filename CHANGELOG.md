@@ -2,6 +2,10 @@
 
 Updates to the [Facebook Ads Library](https://apify.com/data_xplorer/facebook-ads-library?fpr=6vi1cs) Actor used by this repository. Click **Watch > Custom > Releases** at the top of the page to be notified of new ones.
 
+## Actor v1.8 (2026-12-06)
+
+- When a run fails, a short technical report (error type, Actor version, request counts) is sent to the developer so problems can be fixed faster. It never contains your input or your results.
+
 ## Actor v1.7 (2026-12-03)
 
 - Search links whose keyword is written in Arabic, Cyrillic, Chinese or with spaces (instead of the encoded form a browser copies) no longer make the run fail.
